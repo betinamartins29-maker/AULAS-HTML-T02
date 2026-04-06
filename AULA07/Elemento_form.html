@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elemento formulário</title>
+</head>
+<body>
+    
+    <h3>cadastro de aluno </h3>   
+
+        
+    <form action="#">
+        <h1>informações de cadastro</h1>
+    <!-- email ou lugar onde serão direcionadas as informações. -->
+    <label for="nome_usuario">nome:</label>     
+<!-- legenda do ID mostra onde deve ser preenchida a informação -->
+
+    <input type="text" name="name user" id="nome_usuario" size="30">
+<!-- espaço onde deve ser preenchida a informação do usuário. ex: campo nome 
+ -->
+<br><br>
+<label for="contato">telefone:</label>
+<input type="number" name="telefone" id="contato">
+    <br><br>
+    <label for="email">email:</label>
+<input type="email" name="email_usuario" id="email">
+<br><br>
+
+<!-- para adicionar senha -->
+<label for="senha:">senha:</label>
+<input type="password" name="senha" id="senha:">
+
+<!-- onde serão salvas as informações -->
+ <br><br>
+  
+<label for="idade:">informe sua data de nascimento:</label> <br><br>
+<input type="date" name="data" id="idade">
+<br><br>
+<h4>informações do curso:</h4>
+<label for="indicação do CAPS"></label>
+<input type="radio"name="" id="">
+<label for="">sim</label><br>
+<input type="radio" name="" id="">
+<Label for="">não</Label>
+
+<p>Qual o turno?</p>
+<input type="checkbox" name="turno1" id="manha">
+<label for="manha">manha</label>
+<input type="checkbox" name="turno2" id="tarde">
+<label for="tarde">tarde</label>
+<input type="checkbox" name="turno3" id="noite">
+<label for="noturno">noite</label>
+<br><br>
+
+<label for="localidade">unidade do IOS</label> <br>
+
+<select name=""unidades id="localidade">
+    <option value="#" hidden>unidade</option>
+    <option value="sao_leopoldo">Sao Leopoldo
+    <option value="Centro">Centro de Porto Alegre</option>
+    <option value="tramandai">Tramandaí</option>
+    <option value="viamao">Viamão</option>
+    <!-- opção desabilitada selected disabled unidade / option -->
+</select>
+<br><br>
+
+<!-- caixinha de comentários/sugestao -->
+ 
+<label for="feedback">deixe aqui sua sugestão:</label><br><br>
+<textarea name="feedback" id="feedback" placeholder="Gostaria de novos cursos"
+cols="30"
+rows="10"
+minlength="250"
+maxlength="300"
+></textarea>
+
+<br><br>
+
+<input type="submit"  volve="salvar"> 
+    </form>
+
+</body>
+</html>
